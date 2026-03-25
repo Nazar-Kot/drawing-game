@@ -1,6 +1,8 @@
 # .NET
 backend/bin/
 backend/obj/
+backend/.vs/
+backend/*.user
 
 # Node
 frontend/node_modules/

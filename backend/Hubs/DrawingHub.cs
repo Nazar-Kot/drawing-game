@@ -35,7 +35,7 @@ public class DrawingHub : Hub
         _secretWord = null;
         _gameOver = false;
         _users[Context.ConnectionId] = new UserInfo(name, "drawer");
-
+        
         await Groups.AddToGroupAsync(Context.ConnectionId, "game");
         await Clients.Caller.SendAsync("JoinedAsDrawer", name);
         await Clients.All.SendAsync("UserJoined", name, "drawer");
