@@ -31,6 +31,7 @@ builder.Services.AddCors(options =>
 var app = builder.Build();
 
 app.UseCors();
+app.MapGet("/health", () => Results.Ok());
 app.MapHub<DrawingHub>("/hub/drawing");
 
 app.Run();
